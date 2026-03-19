@@ -1,0 +1,28 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+.btn{
+  display: flex;
+  justify-content: center;
+}
+button{
+height: 50px;
+ width: 100px;
+ position: absolute;
+ top: 40%;
+ background-color: black;
+ color: white;
+ font-size: 20px;
+ border-radius: 10px;
+}
+h1 {
+
+  text-align: center;
+}
+h2{
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  color: green;
+}
